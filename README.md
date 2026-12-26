@@ -2,9 +2,9 @@
 
 Mi página personal. La portada es una computadora en 3D con forma de T: la tocás, se abre y muestra sus componentes.
 
-**[Abrir la página](https://portafolio-tomas-de-la-uz.vercel.app)**
+**[Abrir la página](https://tomasdelauz.vercel.app)**
 
-<a href="https://portafolio-tomas-de-la-uz.vercel.app"><img src="docs/portada.webp" width="100%" alt="Portafolio de Tomás de la Uz en la compu y en el celular"></a>
+<a href="https://tomasdelauz.vercel.app"><img src="docs/portada.webp" width="100%" alt="Portafolio de Tomás de la Uz en la compu y en el celular"></a>
 
 ## Cómo está hecho
 
